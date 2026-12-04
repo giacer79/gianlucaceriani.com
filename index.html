@@ -15,20 +15,22 @@
 .cs-hero .hero-content { max-width: 620px; }
 /* immagine a larghezza massima fissa: resta nitida invece di ingrandirsi con lo schermo.
    Il testo sta sotto, centrato nel contenitore come nelle altre pagine. */
-.cs-hero { display: block; min-height: 0; padding-bottom: 64px; }
+.cs-hero { display: block; min-height: 0; padding-bottom: 64px; background: #000; }
+.hero-spot { display: none; }
+.site-header, .site-header.is-scrolled { background: rgba(0, 0, 0, 0.9); }
 .cs-hero::before { content: none; }
 .cs-hero .hero-bg {
   position: relative;
   top: auto;
   left: auto;
   z-index: 0;
-  width: min(80%, 420px);
+  width: min(100%, 630px);
   max-width: none;
   margin: 0 auto;
-  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 47%, #000 64%, transparent 100%);
-  mask-image: radial-gradient(ellipse 50% 50% at 50% 47%, #000 64%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 47%, #000 36%, rgba(0,0,0,.55) 66%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 47%, #000 36%, rgba(0,0,0,.55) 66%, transparent 100%);
 }
-.cs-hero .container { position: relative; margin-top: -24px; display: block; }
+.cs-hero .container { position: relative; margin-top: -40px; display: block; }
 .cs-hero .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); }
 .cs-hero .hero-actions { margin-bottom: 0; }
 .site-header .container { justify-content: flex-start; }
@@ -64,7 +66,7 @@
 <main>
   <section class="hero cs-hero">
     <div class="hero-bg">
-      <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="(min-width: 525px) 420px, 80vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
+      <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="(min-width: 630px) 630px, 100vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
       <svg class="hero-bg-text" viewBox="0 0 1400 1400" aria-hidden="true" focusable="false">
         <g class="art-bar" fill="#ed1748">
           <rect x="488" y="713" width="415" height="28" />
@@ -88,66 +90,6 @@
       </svg>
     </div>
 
-    <svg class="hero-network" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <g fill="none" stroke="#2fe4ef" stroke-width="1">
-        <line x1="40" y1="120" x2="180" y2="60" />
-        <line x1="180" y1="60" x2="320" y2="140" />
-        <line x1="320" y1="140" x2="250" y2="240" />
-        <line x1="250" y1="240" x2="120" y2="260" />
-        <line x1="120" y1="260" x2="40" y2="120" />
-        <line x1="180" y1="60" x2="400" y2="80" />
-        <line x1="320" y1="140" x2="400" y2="80" />
-        <line x1="320" y1="140" x2="480" y2="190" />
-        <line x1="250" y1="240" x2="480" y2="190" />
-        <line x1="250" y1="240" x2="380" y2="300" />
-        <line x1="480" y1="190" x2="380" y2="300" />
-        <line x1="400" y1="80" x2="560" y2="120" />
-        <line x1="480" y1="190" x2="560" y2="120" />
-        <line x1="560" y1="120" x2="620" y2="240" />
-        <line x1="480" y1="190" x2="620" y2="240" />
-        <line x1="380" y1="300" x2="620" y2="240" />
-        <line x1="380" y1="300" x2="500" y2="330" />
-        <line x1="620" y1="240" x2="500" y2="330" />
-        <line x1="560" y1="120" x2="650" y2="60" />
-        <line x1="560" y1="120" x2="720" y2="180" />
-        <line x1="620" y1="240" x2="720" y2="180" />
-        <line x1="650" y1="60" x2="720" y2="180" />
-        <line x1="620" y1="240" x2="700" y2="320" />
-        <line x1="500" y1="330" x2="700" y2="320" />
-        <line x1="720" y1="180" x2="700" y2="320" />
-        <line x1="250" y1="240" x2="300" y2="380" />
-        <line x1="120" y1="260" x2="300" y2="380" />
-        <line x1="120" y1="260" x2="180" y2="400" />
-        <line x1="300" y1="380" x2="180" y2="400" />
-        <line x1="380" y1="300" x2="300" y2="380" />
-        <line x1="380" y1="300" x2="420" y2="420" />
-        <line x1="500" y1="330" x2="420" y2="420" />
-        <line x1="300" y1="380" x2="420" y2="420" />
-        <line x1="500" y1="330" x2="560" y2="420" />
-        <line x1="420" y1="420" x2="560" y2="420" />
-        <line x1="700" y1="320" x2="560" y2="420" />
-      </g>
-      <g fill="#f4f5fa">
-        <circle cx="40" cy="120" r="3" />
-        <circle cx="180" cy="60" r="2.5" />
-        <circle cx="320" cy="140" r="3.5" />
-        <circle cx="250" cy="240" r="2.5" />
-        <circle cx="120" cy="260" r="3" />
-        <circle cx="400" cy="80" r="2.5" />
-        <circle cx="480" cy="190" r="3" />
-        <circle cx="380" cy="300" r="2.5" />
-        <circle cx="560" cy="120" r="3.5" />
-        <circle cx="620" cy="240" r="3" />
-        <circle cx="500" cy="330" r="2.5" />
-        <circle cx="650" cy="60" r="2.5" />
-        <circle cx="720" cy="180" r="3" />
-        <circle cx="700" cy="320" r="2.5" />
-        <circle cx="300" cy="380" r="3" />
-        <circle cx="180" cy="400" r="2.5" />
-        <circle cx="420" cy="420" r="3" />
-        <circle cx="560" cy="420" r="2.5" />
-      </g>
-    </svg>
 
     <div class="container">
       <div class="hero-content reveal">
