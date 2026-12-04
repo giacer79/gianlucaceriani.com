@@ -15,9 +15,9 @@
 .cs-hero .hero-content { max-width: 620px; }
 /* immagine a larghezza massima fissa: resta nitida invece di ingrandirsi con lo schermo.
    Il testo sta sotto, centrato nel contenitore come nelle altre pagine. */
-.cs-hero { display: block; min-height: 0; padding-bottom: 64px; background: radial-gradient(ellipse farthest-corner at 50% 28%, #0114a8 0%, #0112a0 22%, #01107f 42%, #010850 62%, #01041f 82%, #000312 100%); }
+.cs-hero { display: block; min-height: 0; padding-bottom: 64px; background: #000; }
 .hero-spot { display: none; }
-.site-header, .site-header.is-scrolled { background: rgba(0, 3, 22, 0.9); }
+.site-header, .site-header.is-scrolled { background: rgba(0, 0, 0, 0.9); }
 .cs-hero::before { content: none; }
 .cs-hero .hero-bg {
   position: relative;
@@ -27,8 +27,8 @@
   width: min(100%, 630px);
   max-width: none;
   margin: 0 auto;
-  -webkit-mask-image: radial-gradient(ellipse 46% 47% at 50% 47%, #000 52%, rgba(0,0,0,.55) 78%, transparent 100%);
-  mask-image: radial-gradient(ellipse 46% 47% at 50% 47%, #000 52%, rgba(0,0,0,.55) 78%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 46%, #000 28%, rgba(0,0,0,.7) 48%, rgba(0,0,0,.3) 72%, transparent 96%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 46%, #000 28%, rgba(0,0,0,.7) 48%, rgba(0,0,0,.3) 72%, transparent 96%);
 }
 .cs-hero .container { position: relative; margin-top: -40px; display: block; }
 .cs-hero .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); }
