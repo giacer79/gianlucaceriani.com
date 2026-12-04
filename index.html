@@ -43,7 +43,9 @@ body.off::before{opacity:1}
 main{position:relative;z-index:1}
 .eb{fill:#e2f8ff;filter:drop-shadow(0 0 3px rgba(90,200,255,.95)) drop-shadow(0 0 9px rgba(60,150,255,.8));transition:opacity .5s ease}
 .hw{transition:opacity .9s ease}
-body.off .hw{opacity:.1}
+body.off .hw{opacity:0}
+.sh{transition:opacity .9s ease,stroke .9s ease,stroke-width .9s ease}
+body.off .hw.sh{opacity:.5;stroke:#1d3470;stroke-width:3.2}
 .t,.gd,.u{transition:opacity .9s ease,filter .9s ease}
 body.off .t{opacity:.3}
 body.off .gd{opacity:.28}
@@ -61,13 +63,13 @@ body.off .hint{opacity:1;animation:br 2.6s ease-in-out infinite}
 <filter id="g2" x="-60%" y="-80%" width="220%" height="260%"><feGaussianBlur stdDeviation="5.5"/></filter>
 <filter id="sh" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation=".9"/></filter></defs>
 <g transform="translate(0,-12)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path class="hw" d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="#000" stroke-width="5" filter="url(#sh)" transform="translate(.8 1.2)" opacity=".6"/>
+<path class="hw sh" d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="#000" stroke-width="5" filter="url(#sh)" transform="translate(.8 1.2)" opacity=".6"/>
 <path class="hw" d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="#c4e6ff" stroke-opacity=".42" stroke-width="5.6"/>
 <path class="hw" d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="#08122c" stroke-opacity=".92" stroke-width="5.15"/>
 <g id="G"><path d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="url(#n)" stroke-width="12" filter="url(#g2)" opacity=".5"/><path d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="url(#n)" stroke-width="7.5" filter="url(#g)" opacity=".8"/><path d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="url(#n)" stroke-width="4.1"/><path d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="#e6faff" stroke-width="1.4" opacity=".7"/></g>
 <path class="hw" d="M26.8 24.2A11 11 0 1 0 30 32H22" stroke="#fff" stroke-opacity=".5" stroke-width=".4" transform="translate(-.85 -.85)"/>
 
-<path class="hw" d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="#000" stroke-width="5" filter="url(#sh)" transform="translate(.8 1.2)" opacity=".6"/>
+<path class="hw sh" d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="#000" stroke-width="5" filter="url(#sh)" transform="translate(.8 1.2)" opacity=".6"/>
 <path class="hw" d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="#c4e6ff" stroke-opacity=".42" stroke-width="5.6"/>
 <path class="hw" d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="#08122c" stroke-opacity=".92" stroke-width="5.15"/>
 <g id="C"><path d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="url(#n)" stroke-width="12" filter="url(#g2)" opacity=".5"/><path d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="url(#n)" stroke-width="7.5" filter="url(#g)" opacity=".8"/><path d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="url(#n)" stroke-width="4.1"/><path d="M52.8 24.2A11 11 0 1 0 52.8 39.8" stroke="#e6faff" stroke-width="1.4" opacity=".7"/></g>
