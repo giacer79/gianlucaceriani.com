@@ -97,15 +97,19 @@
             <stop offset="0.5" stop-color="#b56cff" />
             <stop offset="1" stop-color="#ff35dc" />
           </linearGradient>
-          <filter id="neon-blur" filterUnits="userSpaceOnUse" x="340" y="380" width="720" height="300"><feGaussianBlur stdDeviation="5" /></filter>
-          <filter id="neon-blur-wide" filterUnits="userSpaceOnUse" x="300" y="340" width="800" height="380"><feGaussianBlur stdDeviation="16" /></filter>
+          <filter id="neon-blur" filterUnits="userSpaceOnUse" x="340" y="430" width="720" height="300"><feGaussianBlur stdDeviation="5" /></filter>
+          <filter id="neon-blur-wide" filterUnits="userSpaceOnUse" x="300" y="390" width="800" height="380"><feGaussianBlur stdDeviation="16" /></filter>
         </defs>
-        <mask id="neon-mask" maskUnits="userSpaceOnUse" x="380" y="420" width="640" height="220">
-          <text x="432" y="588" font-size="131" font-weight="300" textLength="535" lengthAdjust="spacingAndGlyphs" style="fill:#000;stroke:#fff;stroke-width:7;paint-order:stroke"><tspan class="nl" data-i="0">G</tspan><tspan class="nl" data-i="1">R</tspan><tspan class="nl" data-i="2">A</tspan><tspan class="nl" data-i="3">P</tspan><tspan class="nl" data-i="4">H</tspan><tspan class="nl" data-i="5">I</tspan><tspan class="nl" data-i="6">C</tspan></text>
+        <linearGradient id="neon-fade-grad" gradientUnits="userSpaceOnUse" x1="0" y1="566" x2="0" y2="612">
+            <stop offset="0" stop-color="#fff" /><stop offset="1" stop-color="#171717" />
+          </linearGradient>
+        <mask id="neon-fade" maskUnits="userSpaceOnUse" x="380" y="470" width="640" height="220"><rect x="380" y="470" width="640" height="220" fill="url(#neon-fade-grad)" /></mask>
+        <mask id="neon-mask" maskUnits="userSpaceOnUse" x="380" y="470" width="640" height="220">
+          <text x="432" y="632" font-size="131" font-weight="300" textLength="535" lengthAdjust="spacingAndGlyphs" style="fill:#000;stroke:#fff;stroke-width:7;paint-order:stroke"><tspan class="nl" data-i="0">G</tspan><tspan class="nl" data-i="1">R</tspan><tspan class="nl" data-i="2">A</tspan><tspan class="nl" data-i="3">P</tspan><tspan class="nl" data-i="4">H</tspan><tspan class="nl" data-i="5">I</tspan><tspan class="nl" data-i="6">C</tspan></text>
         </mask>
-        <g id="neon-halo" filter="url(#neon-blur-wide)"><rect x="380" y="420" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g>
-        <g id="neon-glow" filter="url(#neon-blur)"><rect x="380" y="420" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g>
-        <rect id="neon-line" x="380" y="420" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" />
+        <g id="neon-halo" filter="url(#neon-blur-wide)"><g mask="url(#neon-fade)"><rect x="380" y="470" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g></g>
+        <g id="neon-glow" filter="url(#neon-blur)"><g mask="url(#neon-fade)"><rect x="380" y="470" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g></g>
+        <g mask="url(#neon-fade)"><rect id="neon-line" x="380" y="470" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g>
         <g class="art-bar" fill="#ed1748">
           <rect x="488" y="713" width="415" height="28" />
           <polygon points="526,714 537.5,704 549,714" />
