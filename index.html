@@ -15,22 +15,22 @@
 .cs-hero .hero-content { max-width: 620px; }
 /* immagine a larghezza massima fissa: resta nitida invece di ingrandirsi con lo schermo.
    Il testo sta sotto, centrato nel contenitore come nelle altre pagine. */
-.cs-hero { display: block; min-height: 0; padding-bottom: 64px; background: #000; }
+.cs-hero { display: block; min-height: 0; padding-bottom: 64px; background: radial-gradient(ellipse farthest-corner at 50% 26%, #0113a4 0%, #0112a0 20%, #01108a 34%, #010c66 50%, #01083f 66%, #010420 82%, #01020f 100%); }
 .hero-spot { display: none; }
-.site-header, .site-header.is-scrolled { background: rgba(0, 0, 0, 0.9); }
+.site-header, .site-header.is-scrolled { background: rgba(1, 3, 16, 0.9); }
 .cs-hero::before { content: none; }
 .cs-hero .hero-bg {
   position: relative;
   top: auto;
   left: auto;
   z-index: 0;
-  width: min(100%, 630px);
+  width: min(100%, 820px);
   max-width: none;
   margin: 0 auto;
-  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 46%, #000 28%, rgba(0,0,0,.7) 48%, rgba(0,0,0,.3) 72%, transparent 96%);
-  mask-image: radial-gradient(ellipse 50% 50% at 50% 46%, #000 28%, rgba(0,0,0,.7) 48%, rgba(0,0,0,.3) 72%, transparent 96%);
+  -webkit-mask-image: radial-gradient(ellipse 44% 45% at 50% 46%, #000 40%, rgba(0,0,0,.6) 66%, rgba(0,0,0,.2) 86%, transparent 100%);
+  mask-image: radial-gradient(ellipse 44% 45% at 50% 46%, #000 40%, rgba(0,0,0,.6) 66%, rgba(0,0,0,.2) 86%, transparent 100%);
 }
-.cs-hero .container { position: relative; margin-top: -40px; display: block; }
+.cs-hero .container { position: relative; margin-top: -60px; display: block; }
 .cs-hero .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); }
 .cs-hero .hero-actions { margin-bottom: 0; }
 .site-header .container { justify-content: flex-start; }
@@ -66,7 +66,7 @@
 <main>
   <section class="hero cs-hero">
     <div class="hero-bg">
-      <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="(min-width: 630px) 630px, 100vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
+      <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="(min-width: 820px) 820px, 100vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
       <svg class="hero-bg-text" viewBox="0 0 1400 1400" aria-hidden="true" focusable="false">
         <g class="art-bar" fill="#ed1748">
           <rect x="488" y="713" width="415" height="28" />
