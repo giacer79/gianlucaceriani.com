@@ -1,20 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <radialGradient id="bg" cx="50%" cy="35%" r="80%">
-      <stop offset="0" stop-color="#0113a4"/><stop offset=".55" stop-color="#010c66"/><stop offset="1" stop-color="#01020f"/>
-    </radialGradient>
-    <linearGradient id="neon" x1="8" y1="0" x2="56" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#3df2ff"/><stop offset=".5" stop-color="#b56cff"/><stop offset="1" stop-color="#ff35dc"/>
-    </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
-  <g fill="none" stroke="url(#neon)" stroke-linecap="round" stroke-linejoin="round">
-    <g filter="url(#glow)" stroke-width="7" opacity=".7">
-      <path d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/>
-    </g>
-    <g stroke-width="5">
-      <path d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/>
-    </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<defs><radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#0113a4"/><stop offset=".55" stop-color="#010c66"/><stop offset="1" stop-color="#01020f"/></radialGradient>
+<linearGradient id="n" x1="8" y1="0" x2="56" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8dfbff"/><stop offset=".55" stop-color="#3fd0ff"/><stop offset="1" stop-color="#3a7bff"/></linearGradient>
+<filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>
+<rect width="64" height="64" rx="14" fill="url(#bg)"/><g fill="none" stroke="url(#n)" stroke-linecap="round" stroke-linejoin="round"><g opacity="1.0"><path filter="url(#g)" stroke-width="7.5" opacity="0.850" d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path stroke-width="4.6" d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path stroke="#eaffff" stroke-width="1.6" opacity=".75" d="M26.8 24.2A11 11 0 1 0 30 32H22"/></g><g opacity="1.0"><path filter="url(#g)" stroke-width="7.5" opacity="0.850" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/><path stroke-width="4.6" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/><path stroke="#eaffff" stroke-width="1.6" opacity=".75" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/></g></g></svg>
