@@ -35,34 +35,62 @@ svg{width:min(78vw,520px);height:auto;overflow:visible}
 .gd{fill:#bfe9ff;opacity:.92}
 .gd text{font-family:Montserrat,Inter,sans-serif;font-weight:500;font-size:2.7px}
 .u{font-weight:500;font-size:clamp(.95rem,3.4vw,1.3rem);letter-spacing:.1em;background:linear-gradient(90deg,#7fdcff,#4fc2ff 45%,#8a9bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 8px rgba(63,150,255,.6));margin-top:1.6rem}
-</style></head><body>
+
+.lg{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;outline-offset:8px;border-radius:12px}
+.lg:focus-visible{outline:1px solid rgba(159,216,255,.6)}
+body::before{content:"";position:fixed;inset:0;background:rgba(0,2,14,.62);pointer-events:none;transition:opacity 1s ease;opacity:0;z-index:0}
+body.off::before{opacity:1}
+main{position:relative;z-index:1}
+.t,.gd,.u{transition:opacity .9s ease,filter .9s ease}
+body.off .t{opacity:.4}
+body.off .gd{opacity:.35}
+body.off .u{opacity:.4;filter:none}
+.hint{font-size:.85rem;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em;color:#cfeaff;text-shadow:0 0 12px rgba(120,190,255,.55);transition:opacity .6s ease;opacity:0}
+body.off .hint{opacity:.9;animation:br 2.6s ease-in-out infinite}
+@keyframes br{50%{opacity:.45}}
+</style></head><body class="off">
 <main>
 <div class="t">Coming soon · 2027</div>
-<svg viewBox="0 0 64 50" role="img" aria-label="GC neon">
+<button class="lg" id="lg" type="button" aria-pressed="false" aria-label="Accendi il neon"><svg viewBox="0 0 64 50" role="img" aria-label="GC neon">
 <defs><linearGradient id="n" x1="8" y1="0" x2="56" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4fcfff"/><stop offset=".5" stop-color="#37b4ff"/><stop offset=".8" stop-color="#4f86ff"/><stop offset="1" stop-color="#8a6cff"/></linearGradient>
 <filter id="g" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>
 <g transform="translate(0,-12)" fill="none" stroke="url(#n)" stroke-linecap="round" stroke-linejoin="round">
 <g id="G"><path filter="url(#g)" stroke-width="7.5" opacity=".85" d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path stroke-width="4.6" d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path stroke="#d4f4ff" stroke-width="1.6" opacity=".6" d="M26.8 24.2A11 11 0 1 0 30 32H22"/></g>
 <g id="C"><path filter="url(#g)" stroke-width="7.5" opacity=".85" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/><path stroke-width="4.6" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/><path stroke="#d4f4ff" stroke-width="1.6" opacity=".6" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/></g>
 </g>
-<g class="gd"><text x="5.70" y="47">G</text><text x="9.20" y="47">R</text><text x="12.57" y="47">A</text><text x="15.96" y="47">P</text><text x="19.29" y="47">H</text><text x="22.89" y="47">I</text><text x="25.14" y="47">C</text><text x="30.62" y="47">D</text><rect x="34.46" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="46.72" width="1.41" height=".28" rx=".06"/><text x="37.48" y="47">S</text><text x="40.57" y="47">I</text><text x="42.82" y="47">G</text><text x="46.31" y="47">N</text><rect x="50.12" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="46.72" width="1.41" height=".28" rx=".06"/><text x="53.14" y="47">R</text></g></svg>
+<g class="gd"><text x="5.70" y="47">G</text><text x="9.20" y="47">R</text><text x="12.57" y="47">A</text><text x="15.96" y="47">P</text><text x="19.29" y="47">H</text><text x="22.89" y="47">I</text><text x="25.14" y="47">C</text><text x="30.62" y="47">D</text><rect x="34.46" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="46.72" width="1.41" height=".28" rx=".06"/><text x="37.48" y="47">S</text><text x="40.57" y="47">I</text><text x="42.82" y="47">G</text><text x="46.31" y="47">N</text><rect x="50.12" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="46.72" width="1.41" height=".28" rx=".06"/><text x="53.14" y="47">R</text></g></svg></button>
+<div class="hint" id="hint">Tap on to connect</div>
 <div class="u">gianlucaceriani.com</div>
 </main>
 <script>
 (function(){
-var G=document.getElementById('G'),C=document.getElementById('C');
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var G=document.getElementById('G'),C=document.getElementById('C'),B=document.getElementById('lg'),DIM=.13;
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function set(el,v){el.style.opacity=v}
-function play(steps,done){var i=0;(function n(){if(i>=steps.length){done&&done();return}var s=steps[i++];set(G,s[0]);set(C,s[1]);setTimeout(n,s[2])})()}
-var ignite=[[0,0,900],[.35,0,45],[0,0,70],[.5,.15,40],[.05,0,110],[.8,.4,35],[.1,.05,60],[1,.6,40],[.3,.1,55],[1,.9,40],[.2,.1,90],[1,1,60],[.4,.7,40],[1,1,0]];
+var on=false,tok=0;
+function play(steps,my,done){var i=0;(function n(){if(tok!==my)return;if(i>=steps.length){done&&done();return}var s=steps[i++];set(G,s[0]);set(C,s[1]);setTimeout(n,s[2])})()}
+var ignite=[[DIM,DIM,120],[.35,0,45],[DIM,DIM,70],[.5,.15,40],[.05,0,110],[.8,.4,35],[.1,.05,60],[1,.6,40],[.3,.1,55],[1,.9,40],[.2,.1,90],[1,1,60],[.4,.7,40],[1,1,0]];
+var out=[[1,1,50],[.25,.25,50],[.9,.9,45],[.15,.15,70],[.6,.45,40],[DIM,DIM,0]];
 var seqs=[
  [[.08,.08,45],[.5,.5,40],[1,1,35],[.08,.08,60],[1,1,0]],
  [[1,.1,40],[1,.1,50],[1,.55,35],[1,1,40],[1,.1,55],[1,1,0]],
  [[.1,1,260],[.45,1,50],[1,1,40],[.1,1,50],[1,1,0]],
  [[.08,.08,40],[.6,.6,35],[1,1,30],[.08,.08,40],[1,1,35],[.08,.08,80],[1,1,0]]
 ];
-set(G,0);set(C,0);
-function loop(){setTimeout(function(){play(seqs[Math.floor(Math.random()*seqs.length)],loop)},350+Math.random()*1300)}
-play(ignite,loop);
+function loop(my){setTimeout(function(){if(tok!==my)return;play(seqs[Math.floor(Math.random()*seqs.length)],my,function(){loop(my)})},350+Math.random()*1300)}
+set(G,DIM);set(C,DIM);
+G.style.transition=C.style.transition='opacity .5s ease';
+B.addEventListener('click',function(){
+ var my=++tok;on=!on;
+ B.setAttribute('aria-pressed',on);B.setAttribute('aria-label',on?'Spegni il neon':'Accendi il neon');
+ if(on){document.body.classList.remove('off');
+  if(calm){set(G,1);set(C,1);return}
+  G.style.transition=C.style.transition='none';
+  play(ignite,my,function(){loop(my)})}
+ else{
+  if(calm){set(G,DIM);set(C,DIM);document.body.classList.add('off');return}
+  G.style.transition=C.style.transition='none';
+  play(out,my,function(){document.body.classList.add('off');G.style.transition=C.style.transition='opacity .5s ease'})}
+});
 })();
 </script></body></html>
