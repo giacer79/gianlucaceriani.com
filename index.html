@@ -72,6 +72,13 @@
 .cat-cta { display: flex; justify-content: center; margin-top: 36px; }
 @media (max-width: 1060px) { .cat-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .cat-grid { grid-template-columns: 1fr; } .cat-card { min-height: 0; } }
+
+/* "GRAPHIC" al neon sopra il nome: contorno sfumato ciano → magenta che pulsa */
+.cs-hero .neon-glow { opacity: .6; animation: neon-glow 2.8s ease-in-out infinite; }
+.cs-hero .neon-line { animation: neon-line 2.8s ease-in-out infinite; }
+@keyframes neon-glow { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
+@keyframes neon-line { 0%, 100% { opacity: .82; } 45%, 55% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .cs-hero .neon-glow, .cs-hero .neon-line { animation: neon-line 2.8s ease-in-out infinite; }
 </style>
 </head>
 <body>
@@ -87,6 +94,19 @@
     <div class="hero-bg">
       <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="(min-width: 820px) 820px, 100vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
       <svg class="hero-bg-text" viewBox="0 0 1400 1400" aria-hidden="true" focusable="false">
+                <defs>
+          <linearGradient id="neon-grad" gradientUnits="userSpaceOnUse" x1="432" y1="0" x2="967" y2="0">
+            <stop offset="0" stop-color="#2ee9ff" />
+            <stop offset="0.5" stop-color="#b56cff" />
+            <stop offset="1" stop-color="#ff2bd0" />
+          </linearGradient>
+          <filter id="neon-blur" filterUnits="userSpaceOnUse" x="340" y="440" width="720" height="280"><feGaussianBlur stdDeviation="6" /></filter>
+        </defs>
+        <mask id="neon-mask" maskUnits="userSpaceOnUse" x="380" y="480" width="640" height="200">
+          <text x="432" y="632" font-size="131" font-weight="300" textLength="535" lengthAdjust="spacingAndGlyphs" style="fill:#000;stroke:#fff;stroke-width:5;paint-order:stroke">GRAPHIC</text>
+        </mask>
+        <g class="neon-glow" filter="url(#neon-blur)"><rect x="380" y="480" width="640" height="200" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g>
+        <rect class="neon-line" x="380" y="480" width="640" height="200" fill="url(#neon-grad)" mask="url(#neon-mask)" />
         <g class="art-bar" fill="#ed1748">
           <rect x="488" y="713" width="415" height="28" />
           <polygon points="526,714 537.5,704 549,714" />
