@@ -23,253 +23,40 @@
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#01020f">
-<title>Gianluca Ceriani — Graphic Designer — Coming soon</title>
-<meta name="description" content="Il nuovo portfolio di Gianluca Ceriani, graphic designer a Milano, è in arrivo." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css" />
+<title>GC — Graphic Designer · Coming soon</title>
 <style>
-/* Pagina "coming soon": riusa hero, rete geometrica e fascia rossa del sito */
-.cs-hero { min-height: 100vh; min-height: 100svh; }
-.cs-hero .hero-content { max-width: 620px; }
-/* immagine a larghezza massima fissa: resta nitida invece di ingrandirsi con lo schermo.
-   Il testo sta sotto, centrato nel contenitore come nelle altre pagine. */
-.cs-hero { display: block; min-height: 0; padding-top: 0; padding-bottom: 64px; background: radial-gradient(ellipse farthest-corner at 50% 26%, #0113a4 0%, #0112a0 20%, #01108a 34%, #010c66 50%, #01083f 66%, #010420 82%, #01020f 100%); }
-.hero-spot { display: none; }
-.cs-hero::before { content: none; }
-.cs-hero .hero-bg {
-  position: relative;
-  top: auto;
-  left: auto;
-  z-index: 0;
-  width: min(100%, 820px);
-  max-width: none;
-  margin: 0 auto;
-}
-.cs-hero .hero-bg-img {
-  -webkit-mask-image: radial-gradient(ellipse 44% 45% at 50% 46%, #000 40%, rgba(0,0,0,.6) 66%, rgba(0,0,0,.2) 86%, transparent 100%);
-  mask-image: radial-gradient(ellipse 44% 45% at 50% 46%, #000 40%, rgba(0,0,0,.6) 66%, rgba(0,0,0,.2) 86%, transparent 100%);
-}
-.cs-hero .art-label { fill: #fff; font-weight: 500; filter: drop-shadow(0 0 10px rgba(1, 18, 160, 0.95)) drop-shadow(0 0 3px rgba(1, 4, 40, 0.9)); }
-.cs-hero .container { position: relative; margin-top: -60px; display: block; }
-@media (max-width: 860px) { .cs-hero .container { margin-top: 8px; } }
-.cs-hero .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); }
-.cs-hero .hero-actions { margin-bottom: 0; }
-.ai-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.ai-card {
-  background: var(--color-bg-alt);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: 28px;
-}
-.ai-card .num {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.8rem;
-  letter-spacing: 0.14em;
-  color: var(--color-cyan);
-  margin-bottom: 14px;
-  display: block;
-}
-.ai-card h3 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: 10px; }
-.ai-card p { color: var(--color-text-dim); font-size: 0.95rem; }
-@media (max-width: 860px) { .ai-grid { grid-template-columns: 1fr; } }
-
-.cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.cat-card {
-  display: flex; flex-direction: column;
-  background: var(--color-bg-alt); border: 1px solid var(--color-border);
-  border-radius: var(--radius); padding: 28px 24px 26px; min-height: 220px;
-  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
-}
-.cat-card:hover { transform: translateY(-4px); border-color: var(--color-cyan); box-shadow: 0 12px 36px rgba(1, 18, 160, 0.45); }
-.cat-card .num { font-family: var(--font-display); font-weight: 700; font-size: .8rem; letter-spacing: .14em; color: var(--color-cyan); margin-bottom: 14px; display: block; }
-.cat-card h3 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: 10px; }
-.cat-card p { color: var(--color-text-dim); font-size: .95rem; }
-.cat-cta { display: flex; justify-content: center; margin-top: 36px; }
-@media (max-width: 1060px) { .cat-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .cat-grid { grid-template-columns: 1fr; } .cat-card { min-height: 0; } }
-
-#neon-halo { opacity: .75; } #neon-glow { opacity: .95; }
-#neon-line, #neon-halo, #neon-glow { transition: opacity 0.03s linear; }
-/* "GRAPHIC" al neon: contorno sfumato ciano → magenta, sfarfallio casuale (script in fondo) */
-</style>
-</head>
-<body>
-
+*{margin:0;box-sizing:border-box}
+html,body{height:100%}
+@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(assets/fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+body{min-height:100%;background:radial-gradient(ellipse 70% 80% at 50% 42%,#0114a8 0,#0112a0 18%,#010c66 50%,#01040f 100%);font-family:Montserrat,Inter,system-ui,sans-serif}
+main{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2rem;height:100%;color:#d6f4ff}
+svg{width:min(78vw,520px);height:auto;overflow:visible}
+.t{font-size:.8rem;letter-spacing:.42em;text-transform:uppercase;color:#9fd8ff;padding-left:.42em}
+.u{font-size:clamp(.78rem,2.6vw,.95rem);font-weight:500;letter-spacing:.3em;text-transform:uppercase;padding-left:.3em;color:#9fd8ff;opacity:.9;margin-top:-1rem}
+</style></head><body>
 <main>
-  <section class="hero cs-hero">
-    <div class="hero-bg">
-      <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="(min-width: 820px) 820px, 100vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
-      <svg class="hero-bg-text" viewBox="0 0 1400 1400" aria-hidden="true" focusable="false">
-                <defs>
-          <linearGradient id="neon-grad" gradientUnits="userSpaceOnUse" x1="432" y1="0" x2="967" y2="0">
-            <stop offset="0" stop-color="#3df2ff" />
-            <stop offset="0.5" stop-color="#b56cff" />
-            <stop offset="1" stop-color="#ff35dc" />
-          </linearGradient>
-          <filter id="neon-blur" filterUnits="userSpaceOnUse" x="340" y="430" width="720" height="300"><feGaussianBlur stdDeviation="5" /></filter>
-          <filter id="neon-blur-wide" filterUnits="userSpaceOnUse" x="300" y="390" width="800" height="380"><feGaussianBlur stdDeviation="16" /></filter>
-        </defs>
-        <linearGradient id="neon-fade-grad" gradientUnits="userSpaceOnUse" x1="0" y1="566" x2="0" y2="612">
-            <stop offset="0" stop-color="#fff" /><stop offset="1" stop-color="#171717" />
-          </linearGradient>
-        <mask id="neon-fade" maskUnits="userSpaceOnUse" x="380" y="470" width="640" height="220"><rect x="380" y="470" width="640" height="220" fill="url(#neon-fade-grad)" /></mask>
-        <mask id="neon-mask" maskUnits="userSpaceOnUse" x="380" y="470" width="640" height="220">
-          <text x="432" y="632" font-size="131" font-weight="300" textLength="535" lengthAdjust="spacingAndGlyphs" style="fill:#000;stroke:#fff;stroke-width:7;paint-order:stroke"><tspan class="nl" data-i="0">G</tspan><tspan class="nl" data-i="1">R</tspan><tspan class="nl" data-i="2">A</tspan><tspan class="nl" data-i="3">P</tspan><tspan class="nl" data-i="4">H</tspan><tspan class="nl" data-i="5">I</tspan><tspan class="nl" data-i="6">C</tspan></text>
-        </mask>
-        <g id="neon-halo" filter="url(#neon-blur-wide)"><g mask="url(#neon-fade)"><rect x="380" y="470" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g></g>
-        <g id="neon-glow" filter="url(#neon-blur)"><g mask="url(#neon-fade)"><rect x="380" y="470" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g></g>
-        <g mask="url(#neon-fade)"><rect id="neon-line" x="380" y="470" width="640" height="220" fill="url(#neon-grad)" mask="url(#neon-mask)" /></g>
-        <g class="art-bar" fill="#ed1748">
-          <rect x="488" y="713" width="415" height="28" />
-          <polygon points="526,714 537.5,704 549,714" />
-          <polygon points="683,740 697,752 711,740" />
-          <polygon points="841,740 853,752 865,740" />
-        </g>
-        <g class="art-lines" stroke="#b9bdd6" stroke-width="1.3" stroke-opacity="0.85">
-          <line x1="582" y1="749" x2="582" y2="787" />
-          <line x1="802" y1="749" x2="802" y2="787" />
-        </g>
-        <g class="art-text">
-          <text x="427.5" y="646" font-size="58" font-weight="300" textLength="292.5" lengthAdjust="spacingAndGlyphs">GIANLUCA</text>
-          <text x="730" y="646" font-size="58" font-weight="600" textLength="214" lengthAdjust="spacingAndGlyphs">CERIANI</text>
-          <text x="512.7" y="734.3" font-size="20.5" font-weight="500" textLength="52.3" lengthAdjust="spacingAndGlyphs">WHO</text>
-          <text x="666.7" y="734.3" font-size="20.5" font-weight="500" textLength="60.7" lengthAdjust="spacingAndGlyphs">WHAT</text>
-          <text x="820.7" y="734.3" font-size="20.5" font-weight="500" textLength="64.3" lengthAdjust="spacingAndGlyphs">WHEN</text>
-          <text x="600.7" y="775.5" font-size="21.5" font-weight="400" textLength="178.7" lengthAdjust="spacingAndGlyphs">Graphic Designer</text>
-          <text x="830.7" y="775.5" font-size="21.5" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs">2027</text>
-        </g>
-        <text class="art-label" x="700" y="1196" font-size="50" text-anchor="middle" letter-spacing="1">graphic tastings</text>
-      </svg>
-    </div>
-
-
-    <div class="container">
-      <div class="hero-content reveal">
-        <span class="eyebrow">Coming soon</span>
-        <h1 class="hero-title" style="-webkit-text-fill-color: var(--color-text); background: none; animation: none;">
-          Il nuovo sito<br />è in arrivo
-        </h1>
-        <p class="hero-subtitle">
-          Sto preparando il mio portfolio: branding, progettazione grafica
-          e illustrazione raccolti in un unico posto. Torna presto a trovarmi.
-        </p>
-        <div class="hero-actions">
-          <a href="mailto:gianluca.ceriani1979@gmail.com" class="btn btn-primary">Scrivimi</a>
-        </div>
-        <div class="field-pills" style="margin-top: 22px;">
-          <span class="pill">Branding</span>
-          <span class="pill">Progettazione grafica</span>
-          <span class="pill">Illustrazione</span>
-          <span class="pill">AI</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="categorie">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="eyebrow">Cosa faccio</span>
-        <h2>Quattro ambiti, un unico sguardo</h2>
-        <p>Di cosa mi occupo: il portfolio completo è in arrivo.</p>
-      </div>
-      <div class="cat-grid reveal">
-        <div class="cat-card">
-          <span class="num">01</span><h3>Branding</h3>
-          <p>Loghi, identità visive e sistemi coordinati che rendono riconoscibile un marchio.</p>
-        </div>
-        <div class="cat-card">
-          <span class="num">02</span><h3>Progettazione grafica</h3>
-          <p>Editoria, packaging e materiali di comunicazione, dall'idea al file pronto per la stampa.</p>
-        </div>
-        <div class="cat-card">
-          <span class="num">03</span><h3>Illustrazione</h3>
-          <p>Immagini e illustrazioni originali, con un occhio di riguardo a luce e colore.</p>
-        </div>
-        <div class="cat-card">
-          <span class="num">04</span><h3>AI</h3>
-          <p>Creatività e automazioni: l'intelligenza artificiale come strumento, il controllo resta al progetto.</p>
-        </div>
-      </div>
-      <div class="cat-cta reveal">
-        <a class="btn btn-primary" href="mailto:gianluca.ceriani1979@gmail.com">Scrivimi</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="eyebrow">AI</span>
-        <h2>Creatività e intelligenza artificiale</h2>
-        <p>
-          Uso l'AI come strumento di lavoro accanto alla progettazione
-          grafica: più velocità sulle parti ripetitive, più tempo per le idee.
-        </p>
-      </div>
-      <div class="ai-grid reveal">
-        <div class="ai-card">
-          <span class="num">01</span>
-          <h3>Immagini e render</h3>
-          <p>Visualizzazioni e ricostruzioni di immagini per presentare un progetto prima di realizzarlo.</p>
-        </div>
-        <div class="ai-card">
-          <span class="num">02</span>
-          <h3>Automazioni per la stampa</h3>
-          <p>Strumenti su misura per impaginazione, controllo dei file e produzione.</p>
-        </div>
-        <div class="ai-card">
-          <span class="num">03</span>
-          <h3>Web e strumenti</h3>
-          <p>Siti e piccole applicazioni sviluppati con l'aiuto dell'AI, con il controllo grafico sempre in mano.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="t">Coming soon · 2027</div>
+<svg viewBox="0 0 64 40" role="img" aria-label="GC neon">
+<defs><linearGradient id="n" x1="8" y1="0" x2="56" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8dfbff"/><stop offset=".5" stop-color="#3fd0ff"/><stop offset=".8" stop-color="#4f86ff"/><stop offset="1" stop-color="#8a6cff"/></linearGradient>
+<filter id="g" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>
+<g transform="translate(0,-12)" fill="none" stroke="url(#n)" stroke-linecap="round" stroke-linejoin="round">
+<g id="G"><path filter="url(#g)" stroke-width="7.5" opacity=".85" d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path stroke-width="4.6" d="M26.8 24.2A11 11 0 1 0 30 32H22"/><path stroke="#eaffff" stroke-width="1.6" opacity=".75" d="M26.8 24.2A11 11 0 1 0 30 32H22"/></g>
+<g id="C"><path filter="url(#g)" stroke-width="7.5" opacity=".85" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/><path stroke-width="4.6" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/><path stroke="#eaffff" stroke-width="1.6" opacity=".75" d="M52.8 24.2A11 11 0 1 0 52.8 39.8"/></g>
+</g></svg>
+<div class="u">GC · Graphic Designer</div>
 </main>
-
-<script src="script.js"></script>
 <script>
-/* Neon "GRAPHIC": sfarfallio casuale come un tubo reale (fermo se l'utente riduce le animazioni) */
-(function () {
-  var line = document.getElementById("neon-line");
-  var glow = document.getElementById("neon-glow");
-  var halo = document.getElementById("neon-halo");
-  var letters = document.querySelectorAll(".nl");
-  if (!line || !glow || !halo) return;
-  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var rnd = function (a, b) { return a + Math.random() * (b - a); };
-  function whole(on) {
-    line.style.opacity = on ? 1 : 0.1;
-    glow.style.opacity = on ? 0.95 : 0.04;
-    halo.style.opacity = on ? 0.75 : 0.02;
-  }
-  function letter(i, on) { letters[i].style.strokeOpacity = on ? 1 : 0.06; }
-  function burst() {
-    var single = Math.random() < 0.5 && letters.length;
-    var i = Math.floor(Math.random() * letters.length);
-    var n = 2 + Math.floor(Math.random() * 6), t = 0;
-    for (var k = 0; k < n; k++) {
-      (function (off, on) {
-        setTimeout(function () { single ? letter(i, false) : whole(false); }, t);
-        t += off;
-        setTimeout(function () { single ? letter(i, true) : whole(true); }, t);
-        t += on;
-      })(rnd(30, 130), rnd(40, 220));
-    }
-    if (Math.random() < 0.3) {   /* a volte si spegne un attimo prima di riaccendersi */
-      setTimeout(function () { single ? letter(i, false) : whole(false); }, t);
-      t += rnd(250, 800);
-      setTimeout(function () { single ? letter(i, true) : whole(true); }, t);
-      t += 80;
-    }
-    setTimeout(burst, t + rnd(900, 4800));
-  }
-  setTimeout(burst, rnd(900, 2200));
+(function(){
+var G=document.getElementById('G'),C=document.getElementById('C');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function set(el,v){el.style.opacity=v}
+function play(steps,done){var i=0;(function n(){if(i>=steps.length){done&&done();return}var s=steps[i++];set(G,s[0]);set(C,s[1]);setTimeout(n,s[2])})()}
+var seqs=[
+ [[.08,.08,70],[.5,.5,60],[1,1,50],[.08,.08,90],[1,1,0]],
+ [[1,.1,60],[1,.1,70],[1,.55,50],[1,1,60],[1,.1,80],[1,1,0]],
+ [[.1,1,420],[.45,1,70],[1,1,60],[.1,1,70],[1,1,0]],
+ [[.08,.08,60],[.6,.6,50],[1,1,40],[.08,.08,60],[1,1,50],[.08,.08,120],[1,1,0]]
+];
+(function loop(){setTimeout(function(){play(seqs[Math.floor(Math.random()*seqs.length)],loop)},600+Math.random()*2200)})();
 })();
-</script>
-</body>
-</html>
+</script></body></html>
