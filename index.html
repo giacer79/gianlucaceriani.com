@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gianluca Ceriani — Graphic Designer — Coming soon</title>
+<meta name="description" content="Il nuovo portfolio di Gianluca Ceriani, graphic designer a Milano, è in arrivo." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<style>
+/* Pagina "coming soon": riusa hero, rete geometrica e fascia rossa del sito */
+.cs-hero { min-height: 100vh; min-height: 100svh; }
+.cs-hero .hero-content { max-width: 620px; }
+/* il blocco testo è più alto di quello della home: l'immagine sale di più */
+@media (min-width: 861px) and (min-aspect-ratio: 1/1) {
+  .cs-hero .hero-bg { top: min(0px, calc(100vh - 400px - 60vw)); }
+}
+.cs-hero .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); }
+.cs-hero .hero-actions { margin-bottom: 0; }
+.site-header .container { justify-content: flex-start; }
+.ai-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ai-card {
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+.ai-card .num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: var(--color-cyan);
+  margin-bottom: 14px;
+  display: block;
+}
+.ai-card h3 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: 10px; }
+.ai-card p { color: var(--color-text-dim); font-size: 0.95rem; }
+@media (max-width: 860px) { .ai-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">GIANLUCA<span> CERIANI</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero cs-hero">
+    <div class="hero-bg">
+      <img class="hero-bg-img" src="assets/img/hero-cover.jpg" srcset="assets/img/hero-cover.jpg 1400w, assets/img/hero-cover@2x.jpg 2800w" sizes="100vw" width="1400" height="1400" alt="Sagoma di un uomo in luce blu e ciano attraversata da un nastro rosso e fucsia" fetchpriority="high" />
+      <svg class="hero-bg-text" viewBox="0 0 1400 1400" aria-hidden="true" focusable="false">
+        <g class="art-bar" fill="#ed1748">
+          <rect x="488" y="713" width="415" height="28" />
+          <polygon points="526,714 537.5,704 549,714" />
+          <polygon points="683,740 697,752 711,740" />
+          <polygon points="841,740 853,752 865,740" />
+        </g>
+        <g class="art-lines" stroke="#b9bdd6" stroke-width="1.3" stroke-opacity="0.85">
+          <line x1="582" y1="749" x2="582" y2="787" />
+          <line x1="802" y1="749" x2="802" y2="787" />
+        </g>
+        <g class="art-text">
+          <text x="427.5" y="646" font-size="58" font-weight="300" textLength="292.5" lengthAdjust="spacingAndGlyphs">GIANLUCA</text>
+          <text x="730" y="646" font-size="58" font-weight="600" textLength="214" lengthAdjust="spacingAndGlyphs">CERIANI</text>
+          <text x="512.7" y="734.3" font-size="20.5" font-weight="500" textLength="52.3" lengthAdjust="spacingAndGlyphs">WHO</text>
+          <text x="666.7" y="734.3" font-size="20.5" font-weight="500" textLength="60.7" lengthAdjust="spacingAndGlyphs">WHAT</text>
+          <text x="820.7" y="734.3" font-size="20.5" font-weight="500" textLength="64.3" lengthAdjust="spacingAndGlyphs">WHEN</text>
+          <text x="600.7" y="775.5" font-size="21.5" font-weight="400" textLength="178.7" lengthAdjust="spacingAndGlyphs">Graphic Designer</text>
+          <text x="830.7" y="775.5" font-size="21.5" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs">2027</text>
+        </g>
+      </svg>
+    </div>
+
+    <svg class="hero-network" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g fill="none" stroke="#2fe4ef" stroke-width="1">
+        <line x1="40" y1="120" x2="180" y2="60" />
+        <line x1="180" y1="60" x2="320" y2="140" />
+        <line x1="320" y1="140" x2="250" y2="240" />
+        <line x1="250" y1="240" x2="120" y2="260" />
+        <line x1="120" y1="260" x2="40" y2="120" />
+        <line x1="180" y1="60" x2="400" y2="80" />
+        <line x1="320" y1="140" x2="400" y2="80" />
+        <line x1="320" y1="140" x2="480" y2="190" />
+        <line x1="250" y1="240" x2="480" y2="190" />
+        <line x1="250" y1="240" x2="380" y2="300" />
+        <line x1="480" y1="190" x2="380" y2="300" />
+        <line x1="400" y1="80" x2="560" y2="120" />
+        <line x1="480" y1="190" x2="560" y2="120" />
+        <line x1="560" y1="120" x2="620" y2="240" />
+        <line x1="480" y1="190" x2="620" y2="240" />
+        <line x1="380" y1="300" x2="620" y2="240" />
+        <line x1="380" y1="300" x2="500" y2="330" />
+        <line x1="620" y1="240" x2="500" y2="330" />
+        <line x1="560" y1="120" x2="650" y2="60" />
+        <line x1="560" y1="120" x2="720" y2="180" />
+        <line x1="620" y1="240" x2="720" y2="180" />
+        <line x1="650" y1="60" x2="720" y2="180" />
+        <line x1="620" y1="240" x2="700" y2="320" />
+        <line x1="500" y1="330" x2="700" y2="320" />
+        <line x1="720" y1="180" x2="700" y2="320" />
+        <line x1="250" y1="240" x2="300" y2="380" />
+        <line x1="120" y1="260" x2="300" y2="380" />
+        <line x1="120" y1="260" x2="180" y2="400" />
+        <line x1="300" y1="380" x2="180" y2="400" />
+        <line x1="380" y1="300" x2="300" y2="380" />
+        <line x1="380" y1="300" x2="420" y2="420" />
+        <line x1="500" y1="330" x2="420" y2="420" />
+        <line x1="300" y1="380" x2="420" y2="420" />
+        <line x1="500" y1="330" x2="560" y2="420" />
+        <line x1="420" y1="420" x2="560" y2="420" />
+        <line x1="700" y1="320" x2="560" y2="420" />
+      </g>
+      <g fill="#f4f5fa">
+        <circle cx="40" cy="120" r="3" />
+        <circle cx="180" cy="60" r="2.5" />
+        <circle cx="320" cy="140" r="3.5" />
+        <circle cx="250" cy="240" r="2.5" />
+        <circle cx="120" cy="260" r="3" />
+        <circle cx="400" cy="80" r="2.5" />
+        <circle cx="480" cy="190" r="3" />
+        <circle cx="380" cy="300" r="2.5" />
+        <circle cx="560" cy="120" r="3.5" />
+        <circle cx="620" cy="240" r="3" />
+        <circle cx="500" cy="330" r="2.5" />
+        <circle cx="650" cy="60" r="2.5" />
+        <circle cx="720" cy="180" r="3" />
+        <circle cx="700" cy="320" r="2.5" />
+        <circle cx="300" cy="380" r="3" />
+        <circle cx="180" cy="400" r="2.5" />
+        <circle cx="420" cy="420" r="3" />
+        <circle cx="560" cy="420" r="2.5" />
+      </g>
+    </svg>
+
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="eyebrow">Coming soon</span>
+        <h1 class="hero-title" style="-webkit-text-fill-color: var(--color-text); background: none; animation: none;">
+          Il nuovo sito<br />è in arrivo
+        </h1>
+        <p class="hero-subtitle">
+          Sto preparando il mio portfolio: branding, progettazione grafica
+          e illustrazione raccolti in un unico posto. Torna presto a trovarmi.
+        </p>
+        <div class="hero-actions">
+          <a href="mailto:gianluca.ceriani1979@gmail.com" class="btn btn-primary">Scrivimi</a>
+        </div>
+        <div class="field-pills" style="margin-top: 22px;">
+          <span class="pill">Branding</span>
+          <span class="pill">Progettazione grafica</span>
+          <span class="pill">Illustrazione</span>
+          <span class="pill">AI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">AI</span>
+        <h2>Creatività e intelligenza artificiale</h2>
+        <p>
+          Uso l'AI come strumento di lavoro accanto alla progettazione
+          grafica: più velocità sulle parti ripetitive, più tempo per le idee.
+        </p>
+      </div>
+      <div class="ai-grid reveal">
+        <div class="ai-card">
+          <span class="num">01</span>
+          <h3>Immagini e render</h3>
+          <p>Visualizzazioni e ricostruzioni di immagini per presentare un progetto prima di realizzarlo.</p>
+        </div>
+        <div class="ai-card">
+          <span class="num">02</span>
+          <h3>Automazioni per la stampa</h3>
+          <p>Strumenti su misura per impaginazione, controllo dei file e produzione.</p>
+        </div>
+        <div class="ai-card">
+          <span class="num">03</span>
+          <h3>Web e strumenti</h3>
+          <p>Siti e piccole applicazioni sviluppati con l'aiuto dell'AI, con il controllo grafico sempre in mano.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
