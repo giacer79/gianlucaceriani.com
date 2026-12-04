@@ -57,6 +57,21 @@
 .ai-card h3 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: 10px; }
 .ai-card p { color: var(--color-text-dim); font-size: 0.95rem; }
 @media (max-width: 860px) { .ai-grid { grid-template-columns: 1fr; } }
+
+.cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.cat-card {
+  display: flex; flex-direction: column;
+  background: var(--color-bg-alt); border: 1px solid var(--color-border);
+  border-radius: var(--radius); padding: 28px 24px 26px; min-height: 220px;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.cat-card:hover { transform: translateY(-4px); border-color: var(--color-cyan); box-shadow: 0 12px 36px rgba(1, 18, 160, 0.45); }
+.cat-card .num { font-family: var(--font-display); font-weight: 700; font-size: .8rem; letter-spacing: .14em; color: var(--color-cyan); margin-bottom: 14px; display: block; }
+.cat-card h3 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: 10px; }
+.cat-card p { color: var(--color-text-dim); font-size: .95rem; }
+.cat-cta { display: flex; justify-content: center; margin-top: 36px; }
+@media (max-width: 1060px) { .cat-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cat-grid { grid-template-columns: 1fr; } .cat-card { min-height: 0; } }
 </style>
 </head>
 <body>
@@ -115,6 +130,37 @@
           <span class="pill">Illustrazione</span>
           <span class="pill">AI</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categorie">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Cosa faccio</span>
+        <h2>Quattro ambiti, un unico sguardo</h2>
+        <p>Di cosa mi occupo: il portfolio completo è in arrivo.</p>
+      </div>
+      <div class="cat-grid reveal">
+        <div class="cat-card">
+          <span class="num">01</span><h3>Branding</h3>
+          <p>Loghi, identità visive e sistemi coordinati che rendono riconoscibile un marchio.</p>
+        </div>
+        <div class="cat-card">
+          <span class="num">02</span><h3>Progettazione grafica</h3>
+          <p>Editoria, packaging e materiali di comunicazione, dall'idea al file pronto per la stampa.</p>
+        </div>
+        <div class="cat-card">
+          <span class="num">03</span><h3>Illustrazione</h3>
+          <p>Immagini e illustrazioni originali, con un occhio di riguardo a luce e colore.</p>
+        </div>
+        <div class="cat-card">
+          <span class="num">04</span><h3>AI</h3>
+          <p>Creatività e automazioni: l'intelligenza artificiale come strumento, il controllo resta al progetto.</p>
+        </div>
+      </div>
+      <div class="cat-cta reveal">
+        <a class="btn btn-primary" href="mailto:gianluca.ceriani1979@gmail.com">Scrivimi</a>
       </div>
     </div>
   </section>
