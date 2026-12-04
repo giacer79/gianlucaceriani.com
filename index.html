@@ -54,6 +54,8 @@ body.off .t{opacity:.3}
 body.off .gd{opacity:.28}
 body.off .u{opacity:.3;filter:none}
 .wrap{position:relative;display:flex;justify-content:center}
+.ck{display:none}
+@media (hover:hover) and (pointer:fine){.tp{display:none}.ck{display:inline}}
 .hint{position:absolute;left:0;right:0;top:40%;transform:translateY(-50%);text-align:center;pointer-events:none;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;padding-left:.3em;color:#e4f4ff;text-shadow:0 0 8px rgba(130,200,255,.9),0 0 18px rgba(80,150,255,.6);transition:opacity .6s ease;opacity:0}
 body.off .hint{opacity:1;animation:br 2.6s ease-in-out infinite}
 @keyframes br{50%{opacity:.55}}
@@ -79,7 +81,7 @@ body.off .hint{opacity:1;animation:br 2.6s ease-in-out infinite}
 </g>
 <g class="gd"><text x="5.70" y="47">G</text><text x="9.20" y="47">R</text><text x="12.57" y="47">A</text><text x="15.96" y="47">P</text><text x="19.29" y="47">H</text><text x="22.89" y="47">I</text><text x="25.14" y="47">C</text><text x="30.62" y="47">D</text><text x="37.48" y="47">S</text><text x="40.57" y="47">I</text><text x="42.82" y="47">G</text><text x="46.31" y="47">N</text><text x="53.14" y="47">R</text></g>
 <g id="E1" class="eb"><rect x="34.46" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="46.72" width="1.41" height=".28" rx=".06"/></g><g id="E2" class="eb"><rect x="50.12" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="46.72" width="1.41" height=".28" rx=".06"/></g></svg></button>
-<div class="hint" id="hint">Tap to connect</div></div>
+<div class="hint" id="hint"><span class="tp">Tap</span><span class="ck">Click</span> to connect</div></div>
 <div class="u">gianlucaceriani.com</div>
 </main>
 <script>
