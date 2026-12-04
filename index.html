@@ -15,9 +15,8 @@
 .cs-hero .hero-content { max-width: 620px; }
 /* immagine a larghezza massima fissa: resta nitida invece di ingrandirsi con lo schermo.
    Il testo sta sotto, centrato nel contenitore come nelle altre pagine. */
-.cs-hero { display: block; min-height: 0; padding-bottom: 64px; background: radial-gradient(ellipse farthest-corner at 50% 26%, #0113a4 0%, #0112a0 20%, #01108a 34%, #010c66 50%, #01083f 66%, #010420 82%, #01020f 100%); }
+.cs-hero { display: block; min-height: 0; padding-top: 0; padding-bottom: 64px; background: radial-gradient(ellipse farthest-corner at 50% 26%, #0113a4 0%, #0112a0 20%, #01108a 34%, #010c66 50%, #01083f 66%, #010420 82%, #01020f 100%); }
 .hero-spot { display: none; }
-.site-header, .site-header.is-scrolled { background: rgba(1, 3, 16, 0.9); }
 .cs-hero::before { content: none; }
 .cs-hero .hero-bg {
   position: relative;
@@ -37,7 +36,6 @@
 @media (max-width: 860px) { .cs-hero .container { margin-top: 8px; } }
 .cs-hero .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); }
 .cs-hero .hero-actions { margin-bottom: 0; }
-.site-header .container { justify-content: flex-start; }
 .ai-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .ai-card {
   background: var(--color-bg-alt);
@@ -79,12 +77,6 @@
 </style>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="container">
-    <a href="index.html" class="logo">GIANLUCA<span> CERIANI</span></a>
-  </div>
-</header>
 
 <main>
   <section class="hero cs-hero">
