@@ -34,7 +34,8 @@ svg{width:min(78vw,520px);height:auto;overflow:visible}
 .t{font-size:.8rem;letter-spacing:.42em;text-transform:uppercase;color:#9fd8ff;padding-left:.42em}
 .gd{fill:#bfe9ff;opacity:.92}
 .gd text{font-family:Montserrat,Inter,sans-serif;font-weight:500;font-size:2.7px}
-.u{font-weight:500;font-size:clamp(.95rem,3.4vw,1.3rem);letter-spacing:.1em;background:linear-gradient(90deg,#7fdcff,#4fc2ff 45%,#8a9bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 8px rgba(63,150,255,.6));margin-top:1.6rem}
+.u{display:inline-block;text-decoration:none;font-weight:500;font-size:.9rem;letter-spacing:.34em;text-transform:uppercase;padding:.85em 1.6em .85em 1.94em;border:1px solid rgba(143,205,255,.55);border-radius:999px;color:#dff4ff;background:rgba(40,110,255,.12);box-shadow:0 0 14px rgba(63,150,255,.45),inset 0 0 12px rgba(63,150,255,.25);text-shadow:0 0 8px rgba(120,200,255,.8);margin-top:1.4rem;transition:opacity .9s ease,box-shadow .3s ease,background .3s ease}
+.u:hover,.u:focus-visible{background:rgba(70,140,255,.25);box-shadow:0 0 22px rgba(90,170,255,.8),inset 0 0 16px rgba(90,170,255,.4);outline:none}
 
 .lg{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;outline-offset:8px;border-radius:12px}
 .lg:focus-visible{outline:1px solid rgba(159,216,255,.6)}
@@ -49,10 +50,10 @@ body.off .hw.sh{opacity:.12;stroke:#1d3470;stroke-width:3.2}
 .rm,.bd{transition:opacity .9s ease,stroke .9s ease,stroke-opacity .9s ease,stroke-width .9s ease}
 body.off .hw.rm{opacity:.17}
 body.off .hw.bd{opacity:1;stroke:#020617;stroke-opacity:1;stroke-width:5.4}
-.t,.gd,.u{transition:opacity .9s ease,filter .9s ease}
+.t,.gd{transition:opacity .9s ease,filter .9s ease}
 body.off .t{opacity:.3}
 body.off .gd{opacity:.28}
-body.off .u{opacity:.3;filter:none}
+body.off .u{opacity:.45;box-shadow:none}
 .wrap{position:relative;display:flex;justify-content:center}
 .ck{display:none}
 @media (hover:hover) and (pointer:fine){.tp{display:none}.ck{display:inline}}
@@ -82,7 +83,7 @@ body.off .hint{opacity:1;animation:br 2.6s ease-in-out infinite}
 <g class="gd"><text x="5.70" y="47">G</text><text x="9.20" y="47">R</text><text x="12.57" y="47">A</text><text x="15.96" y="47">P</text><text x="19.29" y="47">H</text><text x="22.89" y="47">I</text><text x="25.14" y="47">C</text><text x="30.62" y="47">D</text><text x="37.48" y="47">S</text><text x="40.57" y="47">I</text><text x="42.82" y="47">G</text><text x="46.31" y="47">N</text><text x="53.14" y="47">R</text></g>
 <g id="E1" class="eb"><rect x="34.46" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="34.46" y="46.72" width="1.41" height=".28" rx=".06"/></g><g id="E2" class="eb"><rect x="50.12" y="45.11" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="45.92" width="1.41" height=".28" rx=".06"/><rect x="50.12" y="46.72" width="1.41" height=".28" rx=".06"/></g></svg></button>
 <div class="hint" id="hint"><span class="tp">Tap</span><span class="ck">Click</span> to connect</div></div>
-<div class="u">gianlucaceriani.com</div>
+<a class="u" href="mailto:gianluca.ceriani1979@gmail.com?subject=Ciao%20Gianluca">Scrivimi</a>
 </main>
 <script>
 (function(){
